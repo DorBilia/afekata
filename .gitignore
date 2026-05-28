@@ -1,0 +1,27 @@
+# secrets — NEVER commit
+**/.env
+
+# course materials (~299MB; not needed at runtime — app uses the committed prebuilt index)
+מבני נתונים הרצאה - מרוכז - 251011700-0-20251_20260528_1459/
+
+# python / venv
+**/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# transient sqlite (the .db itself is committed)
+**/*.db-wal
+**/*.db-shm
+
+# OS junk
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# cloud-sync (Google Drive / OneDrive) temp folders
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# logs
+*.log
